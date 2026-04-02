@@ -1,0 +1,308 @@
+{
+  "title": "Regulament Staff - Golden Life RP",
+  "version": "1.0",
+  "rules": [
+    "Respectă jucătorii și colegii staff, fără abuz de limbaj.",
+    "Fii imparțial: nu favoriza prieteni / facțiuni / grupuri.",
+    "Nu abuza de puteri/permisiuni pentru avantaje personale.",
+    "Păstrează confidențialitatea informațiilor interne de staff.",
+    "Nu divulga informații personale despre jucători.",
+    "Nu aplica sancțiuni fără motiv și fără dovezi clare.",
+    "Explică deciziile într-un mod calm și profesionist.",
+    "Raportează bug-uri/exploit-uri și nu le folosi.",
+    "Nu accepta mită/donații pentru favoruri staff.",
+    "Respectă ierarhia staff și procedurile interne.",
+    "Ține evidența sancțiunilor/deciziilor când ți se cere.",
+    "Nu folosi comenzi administrative pentru trolling.",
+    "Fii activ și răspunde la ticket-uri în timp rezonabil.",
+    "Nu ignora rapoarte importante (cheating, exploit, abuz).",
+    "Nu provoca conflicte în public; discuțiile interne se fac privat.",
+    "Nu șterge/edita dovezi; păstrează log-urile intacte.",
+    "Nu face reclamă altor servere/proiecte în numele comunității.",
+    "Evită sancțiunile impulsive; verifică contextul.",
+    "Folosește un ton neutru în evenimente/ședințe.",
+    "Nu amenința jucătorii cu sancțiuni fără motiv.",
+    "Nu pedepsești pentru reguli inexistente sau neclare.",
+    "Dacă ești implicat într-un conflict, pasează cazul altui staff.",
+    "Nu modifica reguli/decizii fără aprobarea superiorilor.",
+    "Asigură-te că ai dovezi înainte de ban permanent.",
+    "Respectă timpul jucătorilor: răspunsuri scurte și clare.",
+    "Nu folosi informații OOC ca avantaj IC (metagaming).",
+    "Nu tolera discriminare/rasism/hărțuire în comunitate.",
+    "Nu folosi conturi alternative pentru a testa sancțiuni pe jucători.",
+    "Nu divulga locații/planuri interne ale staff-ului.",
+    "Fii consecvent: sancțiuni similare pentru fapte similare.",
+    "În caz de dubiu, cere opinia unui superior.",
+    "Nu refuza ajutorul unui jucător fără motiv.",
+    "Nu folosi date interne (IP/loguri) în afara scopului staff.",
+    "Nu îți asumi merite pentru munca altui coleg staff.",
+    "Nu forța roleplay-ul; intervii doar când e necesar.",
+    "Nu folosi macro-uri/hack-uri sau programe interzise.",
+    "Nu abuza de teleportări/respawn-uri în mod nejustificat.",
+    "Nu modifica inventare/bani fără aprobare/procedură.",
+    "Respectă politica de avertismente înainte de sancțiuni grave (când se aplică).",
+    "Nu închide ticket-uri fără rezolvare sau fără explicație.",
+    "Nu folosi informații din ticket-uri pentru a hărțui jucători.",
+    "Nu crea zvonuri despre jucători sau staff.",
+    "Nu folosi camera/vocea pentru a intimida.",
+    "Păstrează dovezile într-un format ușor de verificat (print/log).",
+    "Nu aplica sancțiuni pentru dislike personal.",
+    "Când greșești, recunoaște și corectează.",
+    "În caz de urgență (cheat masiv), prioritatea e oprirea abuzului.",
+    "Nu sparge economia/serverul prin comenzi administrative.",
+    "Nu oferi informații despre investigații în desfășurare."
+  ],
+  "questions": [
+    {
+      "q": "Ce trebuie să ai înainte să aplici o sancțiune serioasă?",
+      "options": [
+        { "id": "A", "text": "Doar intuiția ta" },
+        { "id": "B", "text": "Dovezi clare (log/print/video) și context" },
+        { "id": "C", "text": "Părerea prietenilor" },
+        { "id": "D", "text": "Câteva zvonuri din chat" }
+      ],
+      "correctId": "B"
+    },
+    {
+      "q": "Dacă ești implicat direct într-un conflict cu un jucător, ce faci?",
+      "options": [
+        { "id": "A", "text": "Aplici sancțiunea imediat ca să se termine" },
+        { "id": "B", "text": "Pasezi cazul altui staff, ca să rămâi imparțial" },
+        { "id": "C", "text": "Îl ameninți cu ban dacă nu tace" },
+        { "id": "D", "text": "Îl ignori complet" }
+      ],
+      "correctId": "B"
+    },
+    {
+      "q": "Care e regula corectă despre confidențialitatea staff?",
+      "options": [
+        { "id": "A", "text": "Poți spune în public ce se discută intern" },
+        { "id": "B", "text": "Informațiile interne rămân în staff" },
+        { "id": "C", "text": "Poți trimite log-uri oricui cere" },
+        { "id": "D", "text": "Poți divulga decizii înainte de confirmare" }
+      ],
+      "correctId": "B"
+    },
+    {
+      "q": "Cum trebuie să te comporți față de jucători când iei o decizie?",
+      "options": [
+        { "id": "A", "text": "Agresiv și superior" },
+        { "id": "B", "text": "Calm, politicos și profesionist" },
+        { "id": "C", "text": "Ironie și trolling" },
+        { "id": "D", "text": "Fără explicații, doar sancțiuni" }
+      ],
+      "correctId": "B"
+    },
+    {
+      "q": "Ce este interzis ca staff legat de favoruri?",
+      "options": [
+        { "id": "A", "text": "Să fii imparțial" },
+        { "id": "B", "text": "Să accepți mită/donații pentru favoruri" },
+        { "id": "C", "text": "Să ceri dovezi" },
+        { "id": "D", "text": "Să te consulți cu un superior" }
+      ],
+      "correctId": "B"
+    },
+    {
+      "q": "Ce faci când găsești un bug/exploit?",
+      "options": [
+        { "id": "A", "text": "Îl folosești ca să testezi limitele" },
+        { "id": "B", "text": "Îl raportezi și nu îl folosești" },
+        { "id": "C", "text": "Îl vinzi altor jucători" },
+        { "id": "D", "text": "Îl postezi public ca să știe toți" }
+      ],
+      "correctId": "B"
+    },
+    {
+      "q": "Care afirmație despre dovezi este corectă?",
+      "options": [
+        { "id": "A", "text": "Poți edita dovezile ca să se vadă mai bine" },
+        { "id": "B", "text": "Nu ștergi/editezi dovezi; le păstrezi intacte" },
+        { "id": "C", "text": "Dovezile nu contează dacă ești sigur" },
+        { "id": "D", "text": "Dovezile se arată doar prietenilor" }
+      ],
+      "correctId": "B"
+    },
+    {
+      "q": "Ce faci dacă nu ești sigur de o decizie?",
+      "options": [
+        { "id": "A", "text": "Aplici sancțiunea maximă preventiv" },
+        { "id": "B", "text": "Ceri opinia unui superior" },
+        { "id": "C", "text": "Îl lași pe jucător să decidă" },
+        { "id": "D", "text": "Amâni fără să spui nimic" }
+      ],
+      "correctId": "B"
+    },
+    {
+      "q": "Ce este interzis legat de informații personale?",
+      "options": [
+        { "id": "A", "text": "Să protejezi datele jucătorilor" },
+        { "id": "B", "text": "Să divulgi date personale ale jucătorilor" },
+        { "id": "C", "text": "Să păstrezi confidențialitatea" },
+        { "id": "D", "text": "Să explici motivul sancțiunii" }
+      ],
+      "correctId": "B"
+    },
+    {
+      "q": "Când poți schimba reguli/decizii importante?",
+      "options": [
+        { "id": "A", "text": "Oricând, dacă ai chef" },
+        { "id": "B", "text": "Doar cu aprobarea superiorilor/procedură" },
+        { "id": "C", "text": "Când îți cere un prieten" },
+        { "id": "D", "text": "După ce postezi în public" }
+      ],
+      "correctId": "B"
+    },
+    {
+      "q": "Ce este trolling staff?",
+      "options": [
+        { "id": "A", "text": "Folosirea comenzilor admin ca glumă pe jucători" },
+        { "id": "B", "text": "Răspunsul rapid la ticket-uri" },
+        { "id": "C", "text": "Documentarea sancțiunilor" },
+        { "id": "D", "text": "Păstrarea dovezilor" }
+      ],
+      "correctId": "A"
+    },
+    {
+      "q": "Ce trebuie să fie sancțiunile, ca principiu?",
+      "options": [
+        { "id": "A", "text": "Consecvente și proporționale" },
+        { "id": "B", "text": "La întâmplare" },
+        { "id": "C", "text": "Mai dure pentru cei care nu-ți plac" },
+        { "id": "D", "text": "Întotdeauna maxime" }
+      ],
+      "correctId": "A"
+    },
+    {
+      "q": "Ce faci cu discuțiile interne de staff?",
+      "options": [
+        { "id": "A", "text": "Le porți în public, să fie transparență totală" },
+        { "id": "B", "text": "Le păstrezi în privat, între staff" },
+        { "id": "C", "text": "Le postezi pe TikTok" },
+        { "id": "D", "text": "Le trimiți random la jucători" }
+      ],
+      "correctId": "B"
+    },
+    {
+      "q": "Ce este interzis legat de metagaming?",
+      "options": [
+        { "id": "A", "text": "Să folosești informații OOC ca avantaj IC" },
+        { "id": "B", "text": "Să faci roleplay corect" },
+        { "id": "C", "text": "Să raportezi bug-uri" },
+        { "id": "D", "text": "Să explici o sancțiune" }
+      ],
+      "correctId": "A"
+    },
+    {
+      "q": "Ce este obligatoriu când închizi un ticket?",
+      "options": [
+        { "id": "A", "text": "Să-l închizi fără explicații" },
+        { "id": "B", "text": "Să-l rezolvi sau să explici clar de ce se închide" },
+        { "id": "C", "text": "Să dai mute preventiv" },
+        { "id": "D", "text": "Să ignori mesajele" }
+      ],
+      "correctId": "B"
+    },
+    {
+      "q": "Ce trebuie să faci când vezi discriminare/rasism/hărțuire?",
+      "options": [
+        { "id": "A", "text": "Ignori ca să nu te bagi" },
+        { "id": "B", "text": "Intervii conform regulilor și raportezi dacă e cazul" },
+        { "id": "C", "text": "Râzi și încurajezi" },
+        { "id": "D", "text": "Le postezi în public" }
+      ],
+      "correctId": "B"
+    },
+    {
+      "q": "Ce e interzis legat de economie/server?",
+      "options": [
+        { "id": "A", "text": "Să păstrezi log-uri" },
+        { "id": "B", "text": "Să spargi economia cu comenzi admin" },
+        { "id": "C", "text": "Să răspunzi la ticket-uri" },
+        { "id": "D", "text": "Să fii imparțial" }
+      ],
+      "correctId": "B"
+    },
+    {
+      "q": "Ce faci când greșești ca staff?",
+      "options": [
+        { "id": "A", "text": "Ascunzi tot și ștergi log-urile" },
+        { "id": "B", "text": "Recunoști și corectezi" },
+        { "id": "C", "text": "Dai vina pe jucători" },
+        { "id": "D", "text": "Îi dai mute celui care a observat" }
+      ],
+      "correctId": "B"
+    },
+    {
+      "q": "Ce e corect despre ban permanent?",
+      "options": [
+        { "id": "A", "text": "Îl dai fără dovezi, ca să previi" },
+        { "id": "B", "text": "Îl dai după verificare și dovezi solide" },
+        { "id": "C", "text": "Îl dai dacă te enervează cineva" },
+        { "id": "D", "text": "Îl dai la cererea prietenilor" }
+      ],
+      "correctId": "B"
+    },
+    {
+      "q": "Ce e interzis despre investigații în desfășurare?",
+      "options": [
+        { "id": "A", "text": "Să divulgi informații despre investigație" },
+        { "id": "B", "text": "Să păstrezi confidențialitatea" },
+        { "id": "C", "text": "Să ceri ajutor superiorilor" },
+        { "id": "D", "text": "Să verifici log-uri" }
+      ],
+      "correctId": "A"
+    },
+    {
+      "q": "Cum trebuie să fie răspunsurile staff în general?",
+      "options": [
+        { "id": "A", "text": "Scurte, clare și la obiect" },
+        { "id": "B", "text": "Lungi și fără sens" },
+        { "id": "C", "text": "Doar cu amenințări" },
+        { "id": "D", "text": "Doar cu meme-uri" }
+      ],
+      "correctId": "A"
+    },
+    {
+      "q": "Ce este interzis legat de date interne (IP/loguri)?",
+      "options": [
+        { "id": "A", "text": "Să le folosești în afara scopului staff" },
+        { "id": "B", "text": "Să le protejezi" },
+        { "id": "C", "text": "Să le folosești pentru investigații interne" },
+        { "id": "D", "text": "Să le păstrezi confidențiale" }
+      ],
+      "correctId": "A"
+    },
+    {
+      "q": "Ce e corect despre activitate ca staff?",
+      "options": [
+        { "id": "A", "text": "Să ignori ticket-urile" },
+        { "id": "B", "text": "Să răspunzi într-un timp rezonabil" },
+        { "id": "C", "text": "Să răspunzi doar prietenilor" },
+        { "id": "D", "text": "Să nu răspunzi deloc" }
+      ],
+      "correctId": "B"
+    },
+    {
+      "q": "Ce e interzis legat de bani/inventare?",
+      "options": [
+        { "id": "A", "text": "Să modifici bani/inventare fără procedură/aprobare" },
+        { "id": "B", "text": "Să păstrezi dovezi" },
+        { "id": "C", "text": "Să fii imparțial" },
+        { "id": "D", "text": "Să ceri context" }
+      ],
+      "correctId": "A"
+    },
+    {
+      "q": "Ce e corect despre favoritisme?",
+      "options": [
+        { "id": "A", "text": "Sunt ok dacă ești prieten cu cineva" },
+        { "id": "B", "text": "Sunt interzise; deciziile trebuie imparțiale" },
+        { "id": "C", "text": "Sunt recomandate pentru comunitate" },
+        { "id": "D", "text": "Nu contează" }
+      ],
+      "correctId": "B"
+    }
+  ]
+}
+

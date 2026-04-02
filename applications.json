@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "session_id": "23a3886b4a5d6ae43bec581be8931232",
+    "user_id": "123",
+    "ic_name": "TestIC",
+    "ooc_name": "TestOOC",
+    "ooc_age": "20",
+    "target_staff": "ianis",
+    "score": 1,
+    "total": 25,
+    "percentage": 4,
+    "status": "accepted",
+    "answers_json": "[{\"q\":\"Regula 21?\",\"correct\":\"da\",\"answer\":\"da\",\"at\":\"2026-04-02 10:29:30\"},{\"q\":\"Regula 7?\",\"correct\":\"da\",\"answer\":null,\"at\":null},{\"q\":\"Regula 31?\",\"correct\":\"da\",\"answer\":null,\"at\":null},{\"q\":\"Regula 32?\",\"correct\":\"nu\",\"answer\":null,\"at\":null},{\"q\":\"Regula 11?\",\"correct\":\"da\",\"answer\":null,\"at\":null},{\"q\":\"Regula 8?\",\"correct\":\"nu\",\"answer\":null,\"at\":null},{\"q\":\"Regula 1?\",\"correct\":\"da\",\"answer\":null,\"at\":null},{\"q\":\"Regula 22?\",\"correct\":\"nu\",\"answer\":null,\"at\":null},{\"q\":\"Regula 25?\",\"correct\":\"da\",\"answer\":null,\"at\":null},{\"q\":\"Regula 34?\",\"correct\":\"nu\",\"answer\":null,\"at\":null},{\"q\":\"Regula 37?\",\"correct\":\"da\",\"answer\":null,\"at\":null},{\"q\":\"Regula 33?\",\"correct\":\"da\",\"answer\":null,\"at\":null},{\"q\":\"Regula 29?\",\"correct\":\"da\",\"answer\":null,\"at\":null},{\"q\":\"Regula 19?\",\"correct\":\"da\",\"answer\":null,\"at\":null},{\"q\":\"Regula 42?\",\"correct\":\"nu\",\"answer\":null,\"at\":null},{\"q\":\"Regula 2?\",\"correct\":\"nu\",\"answer\":null,\"at\":null},{\"q\":\"Regula 3?\",\"correct\":\"da\",\"answer\":null,\"at\":null},{\"q\":\"Regula 24?\",\"correct\":\"nu\",\"answer\":null,\"at\":null},{\"q\":\"Regula 43?\",\"correct\":\"da\",\"answer\":null,\"at\":null},{\"q\":\"Regula 17?\",\"correct\":\"da\",\"answer\":null,\"at\":null},{\"q\":\"Regula 20?\",\"correct\":\"nu\",\"answer\":null,\"at\":null},{\"q\":\"Regula 12?\",\"correct\":\"nu\",\"answer\":null,\"at\":null},{\"q\":\"Regula 4?\",\"correct\":\"nu\",\"answer\":null,\"at\":null},{\"q\":\"Regula 48?\",\"correct\":\"nu\",\"answer\":null,\"at\":null},{\"q\":\"Regula 38?\",\"correct\":\"nu\",\"answer\":null,\"at\":null}]",
+    "started_at": "2026-04-02 10:29:30",
+    "finished_at": "2026-04-02 10:29:30"
+  }
+]

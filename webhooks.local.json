@@ -1,0 +1,16 @@
+{
+  "baseUrl": "https://Golden-life.com",
+  "localBaseUrl": "auto",
+  "request": {
+    "ianis": "https://discord.com/api/webhooks/1489022613140541581/mSVRFuIaMbOCpbrYhng2Lvb4wxuu2PcIwcFgiQpDhY3x-KhKIuK7lzdTTUQg9ykrAdkz",
+    "bricheagg": "https://discord.com/api/webhooks/1489212726688350351/s0g3etDOlQTF0koqDGPnsiu7QjCh5KqFnQeEY20N_ZKjpE0LjohWDGTjFfmRq-LdhZCJ"
+  },
+  "finished": {
+    "ianis": "https://discord.com/api/webhooks/1489022621239480410/GmF0iZF0MmBOG6xSKpNiFdrUFbvL5egouwrXmTDZQ0ZtrMqFgDmENXGEWyrcZ0_ytkO6",
+    "bricheagg": "https://discord.com/api/webhooks/1489215665830105159/0FwWwdOiSxhglqQ5EbLCUK79uZht6Fbu8NIN5tF4X_QWIx36ok3cRml6wpLMZlblCx3F"
+  },
+  "result": {
+    "ianis": "https://discord.com/api/webhooks/1489212726688350351/s0g3etDOlQTF0koqDGPnsiu7QjCh5KqFnQeEY20N_ZKjpE0LjohWDGTjFfmRq-LdhZCJ",
+    "bricheagg": "https://discord.com/api/webhooks/1489215667872731198/PTNSYJqM7oWHHyDv4ssOzAKUi4G7Ycm9BW4xbQUz7crft-wO_LmqFvnOx4TeMD4EFUIa"
+  }
+}

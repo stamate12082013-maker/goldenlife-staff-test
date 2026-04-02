@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: goldenlife-staff-test
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SESSION_SECRET
+        generateValue: true
+      # Set BASE_URL in Render dashboard after first deploy
+      # e.g. https://goldenlife-staff-test.onrender.com
+      - key: BASE_URL
+        value: ""
+
